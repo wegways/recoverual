@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Recoverual">
+  <!-- Recoverual mark: a DNA double helix, echoing the hero's particle strand. -->
+  <rect width="512" height="512" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round">
+    <path d="M196 76c120 60 120 120 0 180s-120 120 0 180" stroke-width="30"/>
+    <path d="M316 76c-120 60-120 120 0 180s120 120 0 180" stroke-width="30" opacity=".55"/>
+    <path d="M214 126h84M226 206h60M226 306h60M214 386h84" stroke-width="14" opacity=".8"/>
+  </g>
+</svg>
